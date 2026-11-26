@@ -1,7 +1,9 @@
 # Python
 backend/.venv/
+backend/data/artifacts/
 __pycache__/
 *.py[cod]
+.pytest_cache/
 .env
 
 # Node

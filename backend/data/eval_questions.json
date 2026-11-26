@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "question": "用户的 API 地址是什么？",
+    "standard_answer": "https://api.test.com"
+  },
+  {
+    "id": 2,
+    "question": "项目的预算上限是多少？",
+    "standard_answer": "5000 元"
+  },
+  {
+    "id": 3,
+    "question": "预算上限包含哪些开销？",
+    "standard_answer": "模型调用和服务器开销"
+  },
+  {
+    "id": 4,
+    "question": "用户偏好使用哪种编程语言进行开发？",
+    "standard_answer": "Python"
+  },
+  {
+    "id": 5,
+    "question": "后端使用的 Web 框架和 HTTP 客户端分别是什么？",
+    "standard_answer": "FastAPI 和 httpx"
+  },
+  {
+    "id": 6,
+    "question": "数据校验使用哪个库？",
+    "standard_answer": "Pydantic"
+  },
+  {
+    "id": 7,
+    "question": "这个工具的主要用途是什么？",
+    "standard_answer": "新闻聚合分析：抓取多个站点的数据并做摘要"
+  },
+  {
+    "id": 8,
+    "question": "用户建议的第一步工作是什么？",
+    "standard_answer": "先看接口文档，抓取第一页数据后把数据结构给用户确认"
+  },
+  {
+    "id": 9,
+    "question": "用户明确提出的三条关键约束是什么？",
+    "standard_answer": "统一入口为 https://api.test.com；项目预算上限 5000 元（含模型调用与服务器开销）；技术栈只用 Python，不引入其他语言"
+  }
+]

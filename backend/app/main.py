@@ -3,7 +3,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api.routes import health
+from app.api.routes import demo, health
 from app.core.config import settings
 
 
@@ -20,6 +20,7 @@ def create_app() -> FastAPI:
     )
 
     app.include_router(health.router, tags=["health"])
+    app.include_router(demo.router, prefix="/v1/demo", tags=["demo"])
     return app
 
 
