@@ -1,0 +1,16 @@
+{
+  "name": "agent-demo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "FastAPI + Vite + React + TypeScript 前后端分离项目骨架",
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail --names BACKEND,FRONTEND --prefix-colors blue,green \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "dev:backend": "node scripts/dev-backend.mjs",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
